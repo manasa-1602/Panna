@@ -1,0 +1,6 @@
+{
+  "name": "Panna",
+  "description": "Your Space to Learn. A student productivity and academic management app for organizing assignments, study resources, and study schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
